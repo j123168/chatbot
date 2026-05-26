@@ -1,0 +1,28 @@
+# Basic Chatbot
+
+## Goal
+Build a simple rule-based chatbot using Python.
+
+## Features
+- Responds to simple user inputs
+- Uses predefined replies
+- Runs in the console
+- Stops when the user types "bye"
+
+## Concepts Used
+- if-elif statements
+- functions
+- loops
+- input/output
+
+## Sample Inputs
+- hello
+- how are you
+- what is your name
+- bye
+
+## Technologies Used
+- Python
+
+## Author
+Your Name
